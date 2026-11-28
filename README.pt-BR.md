@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # sitemap-lastmod-audit
 
@@ -21,6 +21,8 @@ compara a data do sitemap com as datas que cada página declara.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -228,6 +230,24 @@ A ferramenta generaliza uma lição interna do
 reindexação de uma página, confirmar que o sitemap traz um lastmod real, e
 não a data do último build. A versão pública não tem nenhuma regra
 específica de site, e todo limiar é parâmetro.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é indexação?](https://lucasferrazseo.com/glossario/indexacao/) (verbete do glossário da Lucas Ferraz SEO): o que é indexação e quando uma página pode ficar fora do índice do Google.
+- [IndexNow na prática e quem recebe o aviso em 2026](https://lucasferraz.com/blog/indexnow-na-pratica/) (artigo no lucasferraz.com): como o protocolo IndexNow funciona, quem participa em 2026 e os limites.
+- [Decaimento de citação em IA e o peso da data](https://lucasferraz.com/blog/freshness-e-decaimento-de-citacao/) (artigo no lucasferraz.com): a idade do conteúdo citado por IAs, o lastmod no Google e no Bing e o que é atualização real.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [sitemap-similarity-check](https://github.com/LucasFerrazSEO/sitemap-similarity-check): Encontra páginas quase duplicadas e títulos parecidos em um sitemap.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Crawler educado de links internos: páginas órfãs, profundidade, âncoras genéricas, nofollow e redirecionamentos.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI que transforma uma URL no markdown limpo que um crawler de IA lê sem JavaScript.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI que pontua a prontidão técnica de um site para a busca com IA (llms.txt, bots de IA no robots.txt, schema de entidade).
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 checklists verificáveis (307 itens) para criar e manter sites, cada item ligado à documentação primária.
 
 ## Como contribuir
 
