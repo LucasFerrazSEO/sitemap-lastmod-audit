@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # sitemap-lastmod-audit
 
@@ -23,6 +23,8 @@ The tool prints its report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -226,6 +228,24 @@ The tool generalizes an internal lesson from
 to be reindexed, confirm that the sitemap carries a real lastmod and not
 the date of the last build. The public version has no site-specific rule,
 and every threshold is a parameter.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é indexação?](https://lucasferrazseo.com/glossario/indexacao/) (glossary entry, Lucas Ferraz SEO): what indexing is and when a page can stay out of Google's index.
+- [IndexNow na prática e quem recebe o aviso em 2026](https://lucasferraz.com/blog/indexnow-na-pratica/) (article on lucasferraz.com): how the IndexNow protocol works, its participants in 2026 and its limits.
+- [Decaimento de citação em IA e o peso da data](https://lucasferraz.com/blog/freshness-e-decaimento-de-citacao/) (article on lucasferraz.com): the age of content cited by AI, lastmod in Google and Bing and what counts as a real update.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [sitemap-similarity-check](https://github.com/LucasFerrazSEO/sitemap-similarity-check): Finds near-duplicate pages and similar titles across a sitemap.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Polite internal link crawler: orphans, depth, generic anchors, nofollow and redirects.
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI that turns a URL into the clean markdown an AI crawler reads without JavaScript.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI that scores a site's technical readiness for AI search (llms.txt, AI bots in robots.txt, entity schema).
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 verifiable checklists (307 items) for building and running websites, each item linked to primary documentation.
 
 ## Contributing
 
