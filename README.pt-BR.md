@@ -13,8 +13,28 @@ compara a data do sitemap com as datas que cada página declara.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando de auditoria do lastmod do sitemap |
+| Para quem é | Profissionais de SEO e desenvolvedores, inclusive em pipelines de CI/CD |
+| Problema que resolve | Gerador que carimba a data do build em toda URL quebra a consistência de lastmod em que o Google diz se apoiar |
+| O que verifica | `<lastmod>` ausente ou inválido, data no futuro, data repetida, URL duplicada, divergência das datas da página, status diferente de 200, redirect, canonical para outra URL, noindex |
+| Entrada | URL do sitemap, index, `.xml.gz`, `robots.txt` ou arquivo local (`--file`) |
+| Saída | Relatório no terminal, CSV opcional com uma linha por URL, código de saída 1 com `--strict` |
+| Requisitos | Python 3.9+, `requests` |
+| Onde roda | Localmente, lendo só o sitemap, salvo quando `--verify` baixa uma amostra de páginas com rastreamento educado |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Busca do Google (agendamento de rastreamento e sitemaps) |
+| Limitações | Não executa JavaScript e não tem como saber quando o texto mudou de fato, só o que o sitemap e a página declaram |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

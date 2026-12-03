@@ -15,8 +15,28 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 The tool prints its report in Brazilian Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line sitemap lastmod audit tool |
+| Who it is for | SEO professionals and developers, including CI/CD pipelines |
+| Problem it solves | Generators that stamp the build date on every URL break the lastmod consistency Google says it relies on |
+| What it checks | Missing or invalid `<lastmod>`, future dates, repeated dates, duplicate URLs, divergence from page dates, non-200, redirects, foreign canonical, noindex |
+| Input | Sitemap URL, index, `.xml.gz`, `robots.txt` or local file (`--file`) |
+| Output | Terminal report, optional CSV with one row per URL, exit code 1 with `--strict` |
+| Requirements | Python 3.9+, `requests` |
+| Runs on | Locally, reading only the sitemap unless `--verify` downloads a sample of pages with a polite crawl |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google Search (crawl scheduling and sitemaps) |
+| Limitations | Does not run JavaScript and cannot know when the text actually changed, only what sitemap and page declare |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)

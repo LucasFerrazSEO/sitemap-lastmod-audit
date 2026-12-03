@@ -16,8 +16,28 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 La herramienta imprime su informe en portugués de Brasil.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos de auditoría del lastmod del sitemap |
+| Para quién es | Profesionales de SEO y desarrolladores, también en pipelines de CI/CD |
+| Problema que resuelve | Los generadores que ponen la fecha del build en cada URL rompen la coherencia de lastmod en la que Google dice apoyarse |
+| Qué verifica | `<lastmod>` ausente o inválido, fechas futuras, fechas repetidas, URL duplicadas, divergencia con las fechas de la página, estado distinto de 200, redirecciones, canonical a otra URL, noindex |
+| Entrada | URL del sitemap, índice, `.xml.gz`, `robots.txt` o archivo local (`--file`) |
+| Salida | Informe en la terminal, CSV opcional con una fila por URL, código de salida 1 con `--strict` |
+| Requisitos | Python 3.9+, `requests` |
+| Dónde se ejecuta | Localmente, leyendo solo el sitemap, salvo cuando `--verify` descarga una muestra de páginas con un rastreo cortés |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Búsqueda de Google (programación del rastreo y sitemaps) |
+| Limitaciones | No ejecuta JavaScript y no puede saber cuándo cambió realmente el texto, solo lo que declaran el sitemap y la página |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
