@@ -12,6 +12,8 @@ incluidos), audita cada `<lastmod>` y, con `--verify`, descarga una muestra
 de páginas y compara la fecha del sitemap con las fechas que declara cada
 página.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La herramienta imprime su informe en portugués de Brasil.
 
 ## Contenido

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "sitemap-lastmod-audit"
+abstract: "Sitemap lastmod checker: audits XML sitemap lastmod values for build-time dates, invalid or future dates and mismatches with the dates pages declare. Python CLI, MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/sitemap-lastmod-audit"
+url: "https://lucasferrazseo.com/glossario/indexacao/"
+keywords:
+  - audit
+  - cli
+  - crawling
+  - indexing
+  - lastmod
+  - python
+  - seo
+  - seo-tools
+  - sitemap
+  - technical-seo
+  - xml-sitemap
