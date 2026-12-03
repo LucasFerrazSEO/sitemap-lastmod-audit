@@ -11,6 +11,8 @@ sitemap. Ela lê o sitemap (inclusive index, `.xml.gz` e `robots.txt`),
 audita cada `<lastmod>` e, com `--verify`, baixa uma amostra de páginas e
 compara a data do sitemap com as datas que cada página declara.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

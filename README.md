@@ -11,6 +11,8 @@ reads the sitemap (index, `.xml.gz` or `robots.txt` included), audits every
 `<lastmod>` and, with `--verify`, downloads a sample of pages and compares
 the sitemap date with the dates each page declares.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The tool prints its report in Brazilian Portuguese.
 
 ## Contents
