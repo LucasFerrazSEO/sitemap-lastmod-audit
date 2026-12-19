@@ -12,7 +12,7 @@ incluidos), audita cada `<lastmod>` y, con `--verify`, descarga una muestra
 de páginas y compara la fecha del sitemap con las fechas que declara cada
 página.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 La herramienta imprime su informe en portugués de Brasil.
 
@@ -32,7 +32,7 @@ La herramienta imprime su informe en portugués de Brasil.
 | Superficies relacionadas | Búsqueda de Google (programación del rastreo y sitemaps) |
 | Limitaciones | No ejecuta JavaScript y no puede saber cuándo cambió realmente el texto, solo lo que declaran el sitemap y la página |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -263,10 +263,8 @@ específica de un sitio, y todos los umbrales son parámetros.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é indexação?](https://lucasferrazseo.com/glossario/indexacao/) (entrada del glosario de Lucas Ferraz SEO): qué es la indexación y cuándo una página puede quedar fuera del índice de Google.
-- [IndexNow na prática e quem recebe o aviso em 2026](https://lucasferraz.com/blog/indexnow-na-pratica/) (artículo en lucasferraz.com): cómo funciona el protocolo IndexNow, quién participa en 2026 y sus límites.
 - [Decaimento de citação em IA e o peso da data](https://lucasferraz.com/blog/freshness-e-decaimento-de-citacao/) (artículo en lucasferraz.com): la antigüedad del contenido citado por IA, el lastmod en Google y Bing y qué cuenta como actualización real.
 
 ## Repositorios relacionados

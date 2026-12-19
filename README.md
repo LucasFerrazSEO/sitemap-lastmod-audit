@@ -11,7 +11,7 @@ reads the sitemap (index, `.xml.gz` or `robots.txt` included), audits every
 `<lastmod>` and, with `--verify`, downloads a sample of pages and compares
 the sitemap date with the dates each page declares.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 The tool prints its report in Brazilian Portuguese.
 
@@ -31,7 +31,7 @@ The tool prints its report in Brazilian Portuguese.
 | Related surfaces | Google Search (crawl scheduling and sitemaps) |
 | Limitations | Does not run JavaScript and cannot know when the text actually changed, only what sitemap and page declare |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -253,10 +253,8 @@ and every threshold is a parameter.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é indexação?](https://lucasferrazseo.com/glossario/indexacao/) (glossary entry, Lucas Ferraz SEO): what indexing is and when a page can stay out of Google's index.
-- [IndexNow na prática e quem recebe o aviso em 2026](https://lucasferraz.com/blog/indexnow-na-pratica/) (article on lucasferraz.com): how the IndexNow protocol works, its participants in 2026 and its limits.
 - [Decaimento de citação em IA e o peso da data](https://lucasferraz.com/blog/freshness-e-decaimento-de-citacao/) (article on lucasferraz.com): the age of content cited by AI, lastmod in Google and Bing and what counts as a real update.
 
 ## Related repositories

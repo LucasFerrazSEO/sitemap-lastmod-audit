@@ -11,7 +11,7 @@ sitemap. Ela lê o sitemap (inclusive index, `.xml.gz` e `robots.txt`),
 audita cada `<lastmod>` e, com `--verify`, baixa uma amostra de páginas e
 compara a data do sitemap com as datas que cada página declara.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -29,7 +29,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Busca do Google (agendamento de rastreamento e sitemaps) |
 | Limitações | Não executa JavaScript e não tem como saber quando o texto mudou de fato, só o que o sitemap e a página declaram |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -255,10 +255,8 @@ específica de site, e todo limiar é parâmetro.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é indexação?](https://lucasferrazseo.com/glossario/indexacao/) (verbete do glossário da Lucas Ferraz SEO): o que é indexação e quando uma página pode ficar fora do índice do Google.
-- [IndexNow na prática e quem recebe o aviso em 2026](https://lucasferraz.com/blog/indexnow-na-pratica/) (artigo no lucasferraz.com): como o protocolo IndexNow funciona, quem participa em 2026 e os limites.
 - [Decaimento de citação em IA e o peso da data](https://lucasferraz.com/blog/freshness-e-decaimento-de-citacao/) (artigo no lucasferraz.com): a idade do conteúdo citado por IAs, o lastmod no Google e no Bing e o que é atualização real.
 
 ## Repositórios relacionados
